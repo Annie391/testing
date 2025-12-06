@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    box-shadow: 0 0.5rem 1rem #0003;
+    /* when header sticky */
+    position: sticky;
+    top: 0;
+}
+main {
+    padding: 2rem 5%;
+}
+
+.logo_image {
+    width: 80px;
+    height: 80px;
+}
+
+.logo_img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.menu_list,
+.icon_list {
+    display: flex;
+    gap: 1rem;
+}
+
+.menu_link {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    color: #000;
+    padding: 0.5rem 1rem;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu_link:hover,
+.menu_link.active{
+    background-color: #ed1b26;
+    color: #fff;
+}
+
+
+/* .icon_list { 
+    display: flex;
+    gap: 1rem;
+} */
+.icon_item {
+    width: 3rem;
+    height: 3rem;
+    background: #f0f0f0;
+    /* first method */
+    /* text-align: center;
+    line-height: 3rem; */
+    /* second method */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.icon_link {
+    color: #000;
+    transition: 0.5s;
+}
+
+.icon_item:hover {
+    background-color: #ed1b26;
+}
+
+.icon_item:hover .icon_link {
+    color: #fff;
+    transform: rotate(360deg);
+}
+
+footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+}
+
+.footer_tittle {
+    font-size: 1rem;
+    color: #f0f0f0;
+    text-transform: capitalize;
+
+}
+
+.footer_list {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+}
+
+.footer_link {
+    margin-top: 1rem;
+    color: #000;
+    text-transform: capitalize;
+    transition: 0.5s;
+}
+
+.footer_link:hover {
+    color: #ed1b26;
+    margin-left: 1rem;
+    letter-spacing: 2px;
+}
+
+.social_list {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.social_link {
+    font-size: 1.5rem;
+    color: #000;
+}
+
+.social_link.facebook {
+    color: blue;
+}
+
+.social_link.twitter {
+    color: skyblue;
+
+}
+
+.social_link.youtube {
+    color: red;
+}
+
+.social_link.viber {
+    color: purple;
+}
+
+.social_link.messenger {
+    color: darkorchid;
+}
+.page_tittle {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #000;
+    text-transform: capitalize;
+    margin-bottom: 2rem;
+}
+.form_container {
+    /* background-color: green; */
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 0.5rem 1rem #0003;
+    padding: 2.5rem;
+    border-radius: 1rem;
+
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    gap: 1rem;
+}
+.form_container.register {
+    max-width: 1000px;
+    margin: 0 auto;
+    box-shadow: 0 0.5rem 1rem #0003;
+    padding: 2.5rem;
+    border-radius: 1rem;
+ display: grid;
+    grid-template-columns: repeat(1,1fr);
+    gap: 1rem;
+    
+}
+.form_input {
+    width: 100%;
+    padding: 1rem;
+    background: #f0f0f0;
+    border: 1px solid #000;
+    border-radius: 5px;
+    color: #000;
+    font-size: 1.2rem;
+}
+.btn {
+    width: 100%;
+    padding: 1rem;
+    background: #f0f0f0;
+    border: 1px solid #000;
+    border-radius: 5px;
+    color: #000;
+    font-size: 1.2rem;
+    transition: 0.5s;
+    
+}
+.btn:hover {
+    color: #fff;
+    background-color: #ed1b26;
+}
+.remember_input {
+    accent-color: #ed1b26;
+}
+
+.remember_label {
+    font-size: 1rem;
+    text-transform: capitalize;
+}
+.forgot_register {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.forgot_register a {
+    color: #000;
+    text-transform: capitalize;
+}
+.forgot_register a:hover {
+    text-decoration: underline;
+}
+.forgot_register a:nth-child(2) {
+    color: #ed1b26;
+}
+.form_group{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+
+}
+.form_group.three {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
